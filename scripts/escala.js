@@ -2,11 +2,6 @@ document.addEventListener("DOMContentLoaded", () => {
     
     const escalas = [
         { 
-            nome: "NOVEMBRO", 
-            arquivo: "../escalas/Escala de Novembro - Comunidade Santa Gemma - 2026.jpg", 
-            ativo: true 
-        },
-        { 
             nome: "DEZEMBRO", 
             arquivo: "", 
             ativo: false 
