@@ -1,8 +1,6 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const folhetos = [
-        { data: "22-Nov-26", arquivo: "22-Nov-26.pdf", ativo: true },
-        { data: "29-Nov-26", arquivo: "29-Nov-26.pdf", ativo: true },
         { data: "06-Dez-26", arquivo: "06-Dez-26.pdf", ativo: true },
         { data: "13-Dez-26", arquivo: "13-Dez-26.pdf", ativo: true },
         { data: "20-Dez-26", arquivo: "20-Dez-26.pdf", ativo: true },
@@ -12,8 +10,6 @@ document.addEventListener("DOMContentLoaded", () => {
     ];
 
     const coresButtons = [
-        "#FFD700",
-        "rgb(174, 10, 224)",
         "rgb(174, 10, 224)",
         "rgb(245, 65, 200)",
         "rgb(174, 10, 224)",
