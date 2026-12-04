@@ -3,8 +3,8 @@ document.addEventListener("DOMContentLoaded", () => {
     const escalas = [
         { 
             nome: "DEZEMBRO", 
-            arquivo: "", 
-            ativo: false 
+            arquivo: "./escalas/Escala-Dezembro-AcolitoseCoroinhas.jpg", 
+            ativo: true 
         },
     ];
 
