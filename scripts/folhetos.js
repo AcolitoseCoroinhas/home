@@ -1,18 +1,23 @@
 document.addEventListener("DOMContentLoaded", () => {
 
     const folhetos = [
-        { data: "20-Dez-26", arquivo: "20-Dez-26.pdf", ativo: true },
-        { data: "24-Dez-26", arquivo: "24-Dez-26.pdf", ativo: true },
-        { data: "25-Dez-26", arquivo: "25-Dez-26.pdf", ativo: true },
-        { data: "27-Dez-26", arquivo: "27-Dez-26.pdf", ativo: true },
+        { data: "01-Jan-27", arquivo: "01-jan-27.pdf", ativo: true },
+        { data: "03-Jan-27", arquivo: "03-jan-27.pdf", ativo: true },
+        { data: "10-Jan-27", arquivo: "10-jan-27.pdf", ativo: true },
+        { data: "17-Jan-27", arquivo: "17-jan-27.pdf", ativo: true },
+        { data: "24-Jan-27", arquivo: "24-jan-27.pdf", ativo: true },
+        { data: "31-Jan-27", arquivo: "31-jan-27.pdf", ativo: true },
     ];
 
     const coresButtons = [
-        "rgb(174, 10, 224)",
         "#FFD700",
         "#FFD700",
         "#FFD700",
+        "#5aec20",
+        "#5aec20",
+        "#5aec20",
     ];
+    
     const container = document.getElementById("folhetosContainer");
 
     folhetos.forEach((folheto, index) => {
